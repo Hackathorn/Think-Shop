@@ -1,0 +1,24 @@
+﻿# Local/private working files
+/private/
+/raw-conversations/
+/scratch/
+/tmp/
+
+# Environment / secrets
+.env
+*.key
+*.pem
+*.secret
+
+# Logs
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated exports -- keep source Markdown in repo
+*.tmp
+~$*

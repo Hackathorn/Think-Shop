@@ -1,2 +1,18 @@
-# Auto detect text files and perform LF normalization
+﻿# Normalize text files
 * text=auto
+
+# Markdown and source files
+*.md text
+*.txt text
+*.yml text
+*.yaml text
+*.json text
+
+# Treat office/media files as binary
+*.docx binary
+*.pptx binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
